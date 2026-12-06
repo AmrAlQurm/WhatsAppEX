@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Social Group Sender — newAgent",
+  "version": "1.12.2",
+  "description": "Floating panel for WhatsApp Web: record group names to JSON, choose post.txt, delayed send, auto-reply. MIT License, AMR AHMED.",
+  "author": "AMR AHMED",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://web.whatsapp.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "panel.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Social Group Sender"
+  }
+}
